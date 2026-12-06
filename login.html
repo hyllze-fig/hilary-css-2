@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#cfe7ff">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+
+    <!-- ICON SET (vector icons, pure HTML) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="12" height="12" rx="3"/><path d="M15 10.5 21 7v10l-6-3.5"/></symbol>
+        <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.6-2.4h6.8L17 8h3a1.5 1.5 0 0 1 1.5 1.5v8A2.5 2.5 0 0 1 19 20H5a2.5 2.5 0 0 1-2.5-2.5v-8A1.5 1.5 0 0 1 4 8z"/><circle cx="12" cy="13.5" r="3.6"/></symbol>
+        <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.8 0-1.2-1-1.5-1-2.6 0-1 .8-1.6 1.8-1.6H17a4 4 0 0 0 4-4C21 6.5 17 3 12 3z"/><circle cx="7.5" cy="11" r=".9"/><circle cx="10" cy="7.5" r=".9"/><circle cx="14.5" cy="7.5" r=".9"/></symbol>
+        <symbol id="i-mobile" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.8"/><path d="M10.5 18.5h3"/></symbol>
+        <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.8"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+    </svg>
+
+    <!-- SOFT ANIMATED BACKGROUND (pure CSS) -->
+    <div class="wallpaper" aria-hidden="true">
+        <i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i>
+        <b class="r1"></b><b class="r2"></b>
+        <s style="--s:70px;--x:8%;--t:24s;--dl:-3s;--dx:40px"></s>
+        <s style="--s:36px;--x:22%;--t:19s;--dl:-9s;--dx:-30px"></s>
+        <s style="--s:96px;--x:44%;--t:30s;--dl:-14s;--dx:50px"></s>
+        <s style="--s:44px;--x:63%;--t:21s;--dl:-6s;--dx:-40px"></s>
+        <s style="--s:78px;--x:80%;--t:27s;--dl:-18s;--dx:30px"></s>
+        <s style="--s:30px;--x:92%;--t:17s;--dl:-2s;--dx:-20px"></s>
+    </div>
+
+    <!-- MENU BAR -->
+    <header class="menubar">
+        <nav>
+            <a class="logo" href="index.html" aria-label="Start">H</a>
+            <a class="app" href="login.html">Login</a>
+        </nav>
+        <div class="status" aria-hidden="true">
+            <span class="wifi"><i></i><i></i><i></i></span>
+            <span class="battery"></span>
+            <span>9:41 AM</span>
+        </div>
+    </header>
+
+    <main class="scene">
+
+        <!-- floating app icons -->
+        <span class="app-icon floaty f1" aria-hidden="true"><svg class="ic"><use href="#i-video"/></svg></span>
+        <span class="app-icon floaty f2 t2" aria-hidden="true"><svg class="ic"><use href="#i-camera"/></svg></span>
+        <span class="app-icon floaty f3 t3" aria-hidden="true"><svg class="ic"><use href="#i-palette"/></svg></span>
+        <span class="app-icon floaty f4 t4" aria-hidden="true"><svg class="ic"><use href="#i-mobile"/></svg></span>
+
+        <div class="login glass pop">
+
+            <!-- profile photo (put photo_pro.jpg in this same folder) -->
+            <figure class="avatar sm">
+                <span class="ring"></span>
+                <span class="photo">
+                    <img class="pic" src="photo_pro.jpg" alt="Photo of Hilary Zaire D. Malbasias">
+                </span>
+            </figure>
+
+            <!-- PAGE HEADING -->
+            <h1>Login</h1>
+            <p class="sub">Sign in to view Hilary's profile</p>
+
+            <!-- LOGIN FORM: sends the user to profile.html when submitted -->
+            <form action="profile.html" method="get">
+
+                <!-- USERNAME FIELD -->
+                <div class="field">
+                    <svg class="ic" aria-hidden="true"><use href="#i-user"/></svg>
+                    <input type="text" id="username" name="username" placeholder=" " autocomplete="username" required>
+                    <label for="username">Username</label>
+                </div>
+
+                <!-- PASSWORD FIELD -->
+                <div class="field">
+                    <svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>
+                    <input type="password" id="password" name="password" placeholder=" " autocomplete="current-password" required>
+                    <label for="password">Password</label>
+                </div>
+
+                <!-- LOGIN BUTTON -->
+                <input type="submit" value="Login">
+
+            </form>
+
+            <p class="hint">Both fields are required.</p>
+        </div>
+
+        <p class="login-foot pop" style="--d:.25s">Hilary Zaire D. Malbasias &middot; Laboratory Activity</p>
+
+    </main>
+
+</body>
+</html>
